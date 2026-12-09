@@ -66,7 +66,9 @@ $movieRoot = Join-Path $win64 'ue4ss\Mods\MovieSwap\Movies\Bacchus\Movie'
 $famDir = Join-Path $movieRoot 'Fam'
 $msDir = Join-Path $win64 'ue4ss\Mods\MovieSwap'
 
-Head "femme_swap v1.0.0  ·  PUKEY GODDESS SHOT TRICK"
+$verFile = Join-Path $Kit "VERSION"
+$ver = if (Test-Path $verFile) { (Get-Content $verFile -Raw).Trim() } else { "v?" }
+Head ("femme_swap " + $ver + "  ·  PUKEY GODDESS SHOT TRICK")
 Say ("游戏目录 : " + $game)
 Say ("Win64    : " + $win64)
 
