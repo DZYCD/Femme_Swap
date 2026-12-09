@@ -1,0 +1,11 @@
+把要替换的 mp4 放进这个文件夹（也可以放进 Fam\ Player\ Event\ Logo\ 分类目录），
+然后双击上一层的「install.cmd」。
+
+文件名要和游戏里的原视频一致，例如：
+    T_FAM_CHEERS_A_TYPEA.mp4
+    T_FAM_BOW_A.mp4
+    T_PLAYER_HAMMER_A.mp4
+
+完整名单见上一层 README.md 的「可替换清单」。
+
+规格：2560x1440 / 24fps / 纯绿背景 / H.264 mp4。

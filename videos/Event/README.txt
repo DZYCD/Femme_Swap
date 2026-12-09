@@ -1,0 +1,7 @@
+剧情过场（4 段）放这里。
+
+文件名：
+  T_EVENT_010_090.mp4        （1320×600 宽幅，别做成 16:9）
+  T_PRERENDER_DOOR_OPEN.mp4
+  T_PRERENDER_TITLE.mp4
+  T_PRERENDER_TOILET_STAIRS.mp4

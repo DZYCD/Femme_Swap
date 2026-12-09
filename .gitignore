@@ -1,0 +1,15 @@
+# 用户投放的内容，不进版本库
+save_backups/
+videos/*.mp4
+videos/**/*.mp4
+art/bar.png
+art/bar.jpg
+art/game.png
+art/game.jpg
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log
